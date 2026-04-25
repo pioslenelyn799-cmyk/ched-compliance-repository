@@ -1,0 +1,5 @@
+Options -Indexes
+# Deny access to preview cache
+<IfModule mod_rewrite.c>
+    RewriteRule ^preview_cache/ - [F,L]
+</IfModule>

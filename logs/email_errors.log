@@ -1,0 +1,12 @@
+2026-04-20 16:06:25 | TO: alertsched@gmail.com | SUBJECT: New Requirement Assigned | ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+2026-04-20 16:06:27 | TO: alertsched@gmail.com | SUBJECT: New Requirement Assigned | ERROR: PHP mail() failed
+2026-04-20 16:06:50 | TO: pioslenelyn799@gmail.com | SUBJECT: New PH Requirement Submission | ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+2026-04-20 16:06:52 | TO: pioslenelyn799@gmail.com | SUBJECT: New PH Requirement Submission | ERROR: PHP mail() failed
+2026-04-20 16:07:16 | TO: alertsched@gmail.com | SUBJECT: PH Requirement Approved | ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+2026-04-20 16:07:18 | TO: alertsched@gmail.com | SUBJECT: PH Requirement Approved | ERROR: PHP mail() failed
+2026-04-20 16:07:34 | TO: shanglynne616@gmail.com | SUBJECT: Document Forwarded by Dept. Head | ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+2026-04-20 16:07:36 | TO: shanglynne616@gmail.com | SUBJECT: Document Forwarded by Dept. Head | ERROR: PHP mail() failed
+2026-04-20 16:07:36 | TO: shanglynne616@gmail.com | SUBJECT: Document Forwarded by Dept. Head | ERROR: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+2026-04-20 16:07:38 | TO: shanglynne616@gmail.com | SUBJECT: Document Forwarded by Dept. Head | ERROR: PHP mail() failed
+2026-04-24 19:20:59 | TO: shanglynne616@gmail.com | SUBJECT: Document Resubmitted by Program Head | ERROR: SMTP Error: Could not authenticate.
+2026-04-24 19:21:01 | TO: shanglynne616@gmail.com | SUBJECT: Document Resubmitted by Program Head | ERROR: PHP mail() failed
